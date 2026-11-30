@@ -36,7 +36,7 @@ nav_order: 6
   <h2>Community Engagement and Volunteering</h2>
 <ul class="service-list">
   <li>
-    <strong>Member, Assyrian Studies Association</strong>
+    <strong>Member, <a href="https://www.assyrianstudiesassociation.org/">Assyrian Studies Association</a></strong>
     — Supporting research and community initiatives related to Assyro-Mesopotamian heritage
   </li>
   <li>
