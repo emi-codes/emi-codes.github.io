@@ -32,18 +32,18 @@ nav_order: 6
   <ul class="service-list">
     <li><strong>ACM CHI 2026</strong><i> — Special recognition for outstanding review</i> </li>
   </ul>
+  <div style="margin-top: 2rem;"></div>
   <h2>Community Engagement and Volunteering</h2>
 <ul class="service-list">
   <li>
     <strong>Member, Assyrian Studies Association</strong>
-    <i> — Supporting research and community initiatives related to Assyro-Mesopotamian heritage.</i>
+    — Supporting research and community initiatives related to Assyro-Mesopotamian heritage
   </li>
   <li>
     <strong>Member, Qamishli Hilfswerk-Verein</strong>
-    <i> — Supporting mentorship programs for Syrian refugees in Germany and community-rebuilding initiatives in post-conflict Syria.</i>
+     — Supporting mentorship programs for Syrian refugees in Germany and community-rebuilding initiatives in post-conflict Syria
   </li>
 </ul>
-  </ul>
 
 </div>
 
