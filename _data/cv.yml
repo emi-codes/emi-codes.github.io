@@ -50,8 +50,7 @@ cv:
         start_date: "2026-05"
         end_date: "2026-07"
         highlights:
-          - "Three-month research visit"
-          - "Host supervisor: Dr. Jingjie Li"    
+          - "Three-month research visit at [UP lab](https://www.jingjieli.me/#current-members), led by Dr. Jingjie Li"
 
       - company: Karlsruhe Institute of Technology
         position: Visiting Researcher
@@ -59,8 +58,7 @@ cv:
         start_date: "2025-10"
         end_date: "2026-01"
         highlights:
-          - "Six-week research visit"
-          - "Chair of SECUSO, led by Prof. Dr. Melanie Volkamer"
+          - "Six-week research visit at [SECUSO](https://secuso.aifb.kit.edu/), led by Prof. Dr. Melanie Volkamer"
 
       - company: Connext Communication GmbH
         position: Software Developer
