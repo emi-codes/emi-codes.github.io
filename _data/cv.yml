@@ -49,18 +49,18 @@ cv:
         location: Edinburgh, UK
         start_date: "2026-05"
         end_date: "2026-07"
-        # highlights:
-        #   - "Three-month research visit"
-        #   - "Host supervisor: Dr. Jingjie Li"    
+        highlights:
+          - "Three-month research visit"
+          - "Host supervisor: Dr. Jingjie Li"    
 
       - company: Karlsruhe Institute of Technology
         position: Visiting Researcher
         location: Karlsruhe, Germany
         start_date: "2025-10"
         end_date: "2026-01"
-        # highlights:
-        #   - "Six-week research visit"
-        #   - "Chair of SECUSO, led by Prof. Dr. Melanie Volkamer"
+        highlights:
+          - "Six-week research visit"
+          - "Chair of SECUSO, led by Prof. Dr. Melanie Volkamer"
 
       - company: Connext Communication GmbH
         position: Software Developer
